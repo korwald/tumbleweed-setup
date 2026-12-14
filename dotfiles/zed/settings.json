@@ -1,0 +1,59 @@
+{
+  "project_panel": {
+    "dock": "left"
+  },
+  // Requires the Catppuccin and Catppuccin Icons extensions
+  "theme": "Catppuccin Mocha",
+  "icon_theme": "Catppuccin Mocha",
+  "ui_font_size": 20,
+  "buffer_font_family": "VictorMono Nerd Font Mono",
+  "buffer_font_size": 20,
+  "buffer_line_height": "comfortable",
+  "cursor_shape": "block",
+  "cursor_blink": false,
+  "disable_ai": true,
+  "show_edit_predictions": false,
+  "edit_predictions": {
+    "provider": "none",
+    "button": false
+  },
+  "agent": {
+    "enabled": false,
+    "button": false
+  },
+  "title_bar": {
+    "show_sign_in": false,
+    "show_user_picture": false,
+    "show_user_menu": false,
+    "show_onboarding_banner": false
+  },
+  "collaboration_panel": {
+    "button": false
+  },
+  "toolbar": {
+    "breadcrumbs": true,
+    "quick_actions": false,
+    "selections_menu": false,
+    "agent_review": false
+  },
+  "tab_bar": {
+    "show_nav_history_buttons": false,
+    "show_tab_bar_buttons": false
+  },
+  "tabs": {
+    "file_icons": true,
+    "show_close_button": "hover"
+  },
+  "scrollbar": {
+    "show": "auto"
+  },
+  "minimap": {
+    "show": "never"
+  },
+  "terminal": {
+    "cursor_shape": "block",
+    "blinking": "off",
+    "font_family": "VictorMono Nerd Font Mono",
+    "font_size": 20
+  }
+}
