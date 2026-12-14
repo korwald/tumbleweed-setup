@@ -1,0 +1,73 @@
+{
+  "policies": {
+    "AIControls": {
+      "Default": {
+        "Value": "blocked",
+        "Locked": true
+      }
+    },
+    "AutofillCreditCardEnabled": false,
+    "DisableAccounts": true,
+    "DisableFirefoxStudies": true,
+    "DisableTelemetry": true,
+    "DontCheckDefaultBrowser": true,
+    "ExtensionSettings": {
+      "uBlock0@raymondhill.net": {
+        "installation_mode": "force_installed",
+        "install_url": "https://addons.mozilla.org/firefox/downloads/latest/uBlock0@raymondhill.net/latest.xpi",
+        "private_browsing": true
+      }
+    },
+    "FirefoxHome": {
+      "SponsoredStories": false,
+      "SponsoredTopSites": false,
+      "Stories": false,
+      "Locked": true
+    },
+    "FirefoxSuggest": {
+      "SponsoredSuggestions": false,
+      "Locked": true
+    },
+    "LocalNetworkAccess": {
+      "Enabled": true,
+      "Locked": true
+    },
+    "PasswordManagerEnabled": false,
+    "Permissions": {
+      "Location": {
+        "BlockNewRequests": true,
+        "Locked": true
+      },
+      "Notifications": {
+        "BlockNewRequests": true,
+        "Locked": true
+      },
+      "VirtualReality": {
+        "BlockNewRequests": true,
+        "Locked": true
+      }
+    },
+    "Preferences": {
+      "browser.discovery.enabled": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "extensions.getAddons.showPane": {
+        "Value": false,
+        "Status": "locked"
+      },
+      "extensions.htmlaboutaddons.recommendations.enabled": {
+        "Value": false,
+        "Status": "locked"
+      }
+    },
+    "SearchEngines": {
+      "Default": "DuckDuckGo",
+      "Remove": ["Perplexity", "Bing", "Wikipedia (en)"]
+    },
+    "UserMessaging": {
+      "FirefoxLabs": false
+    },
+    "VisualSearchEnabled": false
+  }
+}

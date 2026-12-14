@@ -1,0 +1,31 @@
+{
+    "logo": {
+        "source": "opensuse",
+        "padding": { "right": 4 }
+    },
+    "display": {
+        "separator": " ➜ ",
+        "color": { "keys": "38;2;203;166;247" }
+    },
+    "modules": [
+        { "type": "title", "key": "", "color": { "user": "blue", "host": "green" } },
+        "break",
+        { "type": "os", "key": "" },
+        { "type": "kernel", "key": "" },
+        { "type": "uptime", "key": "" },
+        "break",
+        { "type": "cpu", "key": "" },
+        { "type": "gpu", "key": "" },
+        { "type": "memory", "key": "" },
+        { "type": "disk", "key": "", "folders": "/" },
+        { "type": "display", "key": "" },
+        "break",
+        { "type": "de", "key": "" },
+        { "type": "wm", "key": "" },
+        { "type": "shell", "key": "" },
+        { "type": "terminal", "key": "" },
+        { "type": "packages", "key": "" },
+        "break",
+        { "type": "colors", "paddingLeft": 4, "symbol": "block" }
+    ]
+}
